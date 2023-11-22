@@ -54,3 +54,11 @@ gcloud projects add-iam-policy-binding \
 --member=serviceAccount:bizvu-production-cloud.svc.id.goog[$K8_NAMESPACE/performy-sa] \
 $PROJECT
 ```
+
+OR
+
+```
+ gcloud projects add-iam-policy-binding $PROJECT \
+    --member "serviceAccount:bizvu-production-cloud.svc.id.goog[$K8_NAMESPACE/performy-sa]" \
+    --role "roles/serviceusage.serviceUsageConsumer"
+```
